@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Top exchange arrow body (white, pointing right) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#E8E0FF"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:pathData="M20,43 L68,43"/>
+
+    <!-- Top arrow head (pointing right) -->
+    <path
+        android:fillColor="#E8E0FF"
+        android:pathData="M65,33.5 L82,43 L65,52.5 Z"/>
+
+    <!-- Bottom exchange arrow body (teal, pointing left) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#80CBC4"
+        android:strokeWidth="6.5"
+        android:strokeLineCap="round"
+        android:pathData="M88,65 L40,65"/>
+
+    <!-- Bottom arrow head (pointing left) -->
+    <path
+        android:fillColor="#80CBC4"
+        android:pathData="M43,55.5 L26,65 L43,74.5 Z"/>
+
+    <!-- Lightning bolt — amber gold, center -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M58,36 L47,57 L55,57 L44,78 L65,55 L57,55 Z"/>
+
+</vector>

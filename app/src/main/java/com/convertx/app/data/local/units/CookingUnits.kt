@@ -1,0 +1,55 @@
+package com.convertx.app.data.local.units
+
+import com.convertx.app.domain.model.Category
+import com.convertx.app.domain.model.UnitItem
+
+object CookingUnits {
+    // Base: Milliliter
+    val all = listOf(
+        UnitItem("ml", "Milliliter", "mL", Category.COOKING,
+            toBase = { it }, fromBase = { it }, isSI = true, groupLabel = "Metric"),
+        UnitItem("l", "Liter", "L", Category.COOKING,
+            toBase = { it * 1000.0 }, fromBase = { it / 1000.0 },
+            isSI = true, groupLabel = "Metric"),
+        UnitItem("metric_tsp", "Teaspoon (Metric)", "tsp", Category.COOKING,
+            toBase = { it * 5.0 }, fromBase = { it / 5.0 }, groupLabel = "Metric"),
+        UnitItem("metric_tbsp", "Tablespoon (Metric)", "tbsp", Category.COOKING,
+            toBase = { it * 15.0 }, fromBase = { it / 15.0 }, groupLabel = "Metric"),
+        UnitItem("metric_cup", "Cup (Metric)", "cup", Category.COOKING,
+            toBase = { it * 250.0 }, fromBase = { it / 250.0 }, groupLabel = "Metric"),
+        UnitItem("us_tsp", "Teaspoon (US)", "tsp", Category.COOKING,
+            toBase = { it * 4.92892 }, fromBase = { it / 4.92892 }, groupLabel = "US"),
+        UnitItem("us_tbsp", "Tablespoon (US)", "tbsp", Category.COOKING,
+            toBase = { it * 14.7868 }, fromBase = { it / 14.7868 }, groupLabel = "US"),
+        UnitItem("us_cup", "Cup (US)", "cup", Category.COOKING,
+            toBase = { it * 236.588 }, fromBase = { it / 236.588 }, groupLabel = "US"),
+        UnitItem("us_floz", "Fluid Ounce (US)", "fl oz", Category.COOKING,
+            toBase = { it * 29.5735 }, fromBase = { it / 29.5735 }, groupLabel = "US"),
+        UnitItem("us_pt", "Pint (US)", "pt", Category.COOKING,
+            toBase = { it * 473.176 }, fromBase = { it / 473.176 }, groupLabel = "US"),
+        UnitItem("us_qt", "Quart (US)", "qt", Category.COOKING,
+            toBase = { it * 946.353 }, fromBase = { it / 946.353 }, groupLabel = "US"),
+        UnitItem("us_gal", "Gallon (US)", "gal", Category.COOKING,
+            toBase = { it * 3785.41 }, fromBase = { it / 3785.41 }, groupLabel = "US"),
+        UnitItem("uk_tsp", "Teaspoon (UK)", "tsp", Category.COOKING,
+            toBase = { it * 5.91939 }, fromBase = { it / 5.91939 }, groupLabel = "UK"),
+        UnitItem("uk_tbsp", "Tablespoon (UK)", "tbsp", Category.COOKING,
+            toBase = { it * 17.7582 }, fromBase = { it / 17.7582 }, groupLabel = "UK"),
+        UnitItem("uk_cup", "Cup (UK)", "cup", Category.COOKING,
+            toBase = { it * 284.131 }, fromBase = { it / 284.131 }, groupLabel = "UK"),
+        UnitItem("uk_floz", "Fluid Ounce (UK)", "fl oz", Category.COOKING,
+            toBase = { it * 28.4131 }, fromBase = { it / 28.4131 }, groupLabel = "UK"),
+        UnitItem("uk_pt", "Pint (UK)", "pt", Category.COOKING,
+            toBase = { it * 568.261 }, fromBase = { it / 568.261 }, groupLabel = "UK"),
+        UnitItem("jp_cup", "Cup (Japanese)", "cup", Category.COOKING,
+            toBase = { it * 200.0 }, fromBase = { it / 200.0 }, groupLabel = "Japanese"),
+        UnitItem("dash", "Dash", "dash", Category.COOKING,
+            toBase = { it * 0.616 }, fromBase = { it / 0.616 }, groupLabel = "Pinch/Drop"),
+        UnitItem("pinch", "Pinch", "pinch", Category.COOKING,
+            toBase = { it * 0.308 }, fromBase = { it / 0.308 }, groupLabel = "Pinch/Drop"),
+        UnitItem("drop", "Drop", "drop", Category.COOKING,
+            toBase = { it * 0.051 }, fromBase = { it / 0.051 }, groupLabel = "Pinch/Drop"),
+        UnitItem("smidge", "Smidge", "smidge", Category.COOKING,
+            toBase = { it * 0.154 }, fromBase = { it / 0.154 }, groupLabel = "Pinch/Drop"),
+    )
+}

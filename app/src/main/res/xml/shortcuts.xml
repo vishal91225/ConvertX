@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="length_converter"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_length"
+        android:shortcutLongLabel="@string/shortcut_length_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.convertx.app.MainActivity"
+            android:targetPackage="com.convertx.app"
+            android:data="convertx://converter/LENGTH" />
+        <categories android:name="android.shortcut.conversation" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="currency_converter"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_currency"
+        android:shortcutLongLabel="@string/shortcut_currency_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.convertx.app.MainActivity"
+            android:targetPackage="com.convertx.app"
+            android:data="convertx://converter/CURRENCY" />
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="weight_converter"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/shortcut_weight"
+        android:shortcutLongLabel="@string/shortcut_weight_long">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="com.convertx.app.MainActivity"
+            android:targetPackage="com.convertx.app"
+            android:data="convertx://converter/WEIGHT" />
+    </shortcut>
+
+</shortcuts>

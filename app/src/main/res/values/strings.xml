@@ -1,0 +1,121 @@
+<resources>
+    <string name="app_name">ConvertX</string>
+    <string name="app_tagline">500+ Units • 20 Categories • Live Currency</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_favorites">Favorites</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">500+ Units, 20 Categories</string>
+    <string name="onboarding_desc_1">Convert anything — length, weight, temperature, currency and much more.</string>
+    <string name="onboarding_title_2">Live Currency Rates</string>
+    <string name="onboarding_desc_2">Always up-to-date exchange rates for 170+ world currencies.</string>
+    <string name="onboarding_title_3">Works Completely Offline</string>
+    <string name="onboarding_desc_3">All conversions work without internet. Currency uses last cached rates.</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+
+    <!-- Converter -->
+    <string name="converter_from">From</string>
+    <string name="converter_to">To</string>
+    <string name="converter_swap">Swap units</string>
+    <string name="converter_copy">Copy</string>
+    <string name="converter_share">Share</string>
+    <string name="converter_save">Save</string>
+    <string name="converter_copied">Copied to clipboard</string>
+    <string name="converter_show_all">Show all units</string>
+    <string name="converter_hide_all">Hide</string>
+    <string name="converter_formula">Formula</string>
+    <string name="converter_did_you_know">Did You Know?</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_empty">No conversions yet.\nStart converting!</string>
+    <string name="history_clear_all">Clear All</string>
+    <string name="history_clear_confirm">Clear all history?</string>
+    <string name="history_today">Today</string>
+    <string name="history_yesterday">Yesterday</string>
+    <string name="history_this_week">This Week</string>
+    <string name="history_earlier">Earlier</string>
+
+    <!-- Favorites -->
+    <string name="favorites_title">Favorites</string>
+    <string name="favorites_empty">Pin your first conversion\nby tapping ★</string>
+    <string name="favorites_limit">Upgrade to Pro for unlimited favorites</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_dynamic_color">Dynamic Color</string>
+    <string name="settings_preferences">Preferences</string>
+    <string name="settings_number_format">Number Format</string>
+    <string name="settings_decimal_places">Decimal Places</string>
+    <string name="settings_haptic">Haptic Feedback</string>
+    <string name="settings_currency">Currency</string>
+    <string name="settings_auto_refresh">Auto-refresh Rates</string>
+    <string name="settings_base_currency">Base Currency</string>
+    <string name="settings_data">Data</string>
+    <string name="settings_clear_history">Clear History</string>
+    <string name="settings_clear_cache">Clear Currency Cache</string>
+    <string name="settings_export">Export History as CSV</string>
+    <string name="settings_pro">ConvertX Pro</string>
+    <string name="settings_upgrade">Upgrade to Pro</string>
+    <string name="settings_restore">Restore Purchase</string>
+    <string name="settings_about">About</string>
+    <string name="settings_rate">Rate on Play Store</string>
+    <string name="settings_privacy">Privacy Policy</string>
+    <string name="settings_terms">Terms of Service</string>
+    <string name="settings_contact">Contact / Feedback</string>
+    <string name="settings_licenses">Open Source Licenses</string>
+
+    <!-- Currency -->
+    <string name="currency_last_updated">Rates as of %s</string>
+    <string name="currency_offline">Using cached rates</string>
+    <string name="currency_refresh">Refresh Rates</string>
+    <string name="currency_loading">Fetching latest rates…</string>
+    <string name="currency_error">Could not fetch rates. Using cached data.</string>
+
+    <!-- Errors -->
+    <string name="error_invalid_input">Invalid input</string>
+    <string name="error_division_zero">Cannot divide by zero</string>
+    <string name="error_overflow">Number too large</string>
+
+    <!-- Pro -->
+    <string name="pro_price">₹299 one-time</string>
+    <string name="pro_unlock_history">Unlimited History</string>
+    <string name="pro_unlock_favorites">Unlimited Favorites</string>
+    <string name="pro_unlock_ads">No Ads Forever</string>
+    <string name="pro_unlock_export">Export as CSV</string>
+    <string name="pro_unlock_widget">Custom Widget</string>
+
+    <string name="shortcut_length">Length</string>
+    <string name="shortcut_length_long">Convert Length Units</string>
+    <string name="shortcut_currency">Currency</string>
+    <string name="shortcut_currency_long">Convert Currency</string>
+    <string name="shortcut_weight">Weight</string>
+    <string name="shortcut_weight_long">Convert Weight Units</string>
+
+    <!-- CSV Import/Export -->
+    <string name="import_csv">Import from CSV</string>
+    <string name="export_csv">Export as CSV</string>
+
+    <!-- Custom Units -->
+    <string name="add_custom_unit">Add Custom Unit</string>
+    <string name="custom_unit_hint">e.g. 1 Chai Cup = 150 mL</string>
+
+    <!-- Notifications -->
+    <string name="notification_currency_channel">Currency Rate Alerts</string>
+    <string name="notification_currency_title">💱 Currency Alert</string>
+
+    <!-- Widget -->
+    <string name="widget_description">ConvertX quick converter widget</string>
+
+    <!-- Shortcuts -->
+    <string name="shortcut_temperature">Temperature</string>
+    <string name="shortcut_temperature_long">Convert Temperature Units</string>
+</resources>
